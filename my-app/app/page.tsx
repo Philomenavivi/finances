@@ -1,15 +1,17 @@
-import Image from "next/image";
-import Who  from "./client component/who we are";
+
+import VideoComponent from "./about/_components/video";
 
 export default function Home() {
   return (
-    <>
     <div>
-      <Who  />
+      <VideoComponent />
+    
+      <div className="p-20 text-2xl">
       </div>
+      
+    </div>
 
-    </>
-  
+    
 
   );
 }
